@@ -1,0 +1,309 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Максим и Софья | Приглашение на свадьбу 08.08.2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Parisienne для заголовков, Roboto для текста -->
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💍</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Главный баннер с детскими фото и таймером -->
+        <header class="main-header">
+            <div class="childhood-photos">
+                <div class="child-photo-frame">
+                    <img src="m15.jpg" alt="Максим в детстве" class="child-photo">
+                    <p class="photo-label">Максим</p>
+                </div>
+                <div class="child-photo-frame">
+                    <img src="c5.jpg" alt="Софья в детстве" class="child-photo">
+                    <p class="photo-label">Софья</p>
+                </div>
+            </div>
+
+            <h1 class="main-title">Мы выросли, и теперь нам можно</h1>
+            <p class="wedding-date">08 августа 2026</p>
+
+            <div class="countdown" id="countdown">
+                <div class="time-box"><span id="weeks">00</span><small>недель</small></div>
+                <div class="time-box"><span id="days">00</span><small>дней</small></div>
+                <div class="time-box"><span id="hours">00</span><small>часов</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>минут</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>секунд</small></div>
+            </div>
+        </header>
+
+        <!-- Блок с текстом приглашения -->
+        <section class="invitation-text">
+            <h2><i class="fas fa-envelope-open-text"></i> Дорогие друзья и родные!</h2>
+            <p>Мы рады сообщить Вам, что <strong>08 августа 2026</strong> состоится самое главное торжество в нашей жизни - день нашей свадьбы!</p>
+            <p>Приглашаем Вас разделить с нами радость этого незабываемого дня.</p>
+
+            <div class="details-card">
+                <h3><i class="fas fa-info-circle"></i> Детали мероприятия</h3>
+                <p><i class="far fa-clock"></i> <strong>14:30</strong> – Сбор гостей на welcome-зоне</p>
+                <p><i class="fas fa-ring"></i> <strong>15:00</strong> – Начало церемонии бракосочетания</p>
+                <p><i class="fas fa-glass-cheers"></i> <strong>16:00</strong> – Переход в банкетный зал</p>
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Место:</strong> Ресторан "Гранд", Касимов, ул. 50 лет СССР, 20А</p>
+            </div>
+        </section>
+
+        <!-- Совместное фото -->
+        <section class="photo-section">
+            <div class="photo-container">
+                <img src="vm.jpg" alt="Максим и Софья вместе" class="main-couple-photo">
+                <p class="photo-caption">Вместе мы создаём наше будущее</p>
+            </div>
+        </section>
+
+        <!-- Фото жениха и невесты -->
+        <section class="individuals-section">
+            <h2><i class="fas fa-heart"></i> Знакомьтесь поближе</h2>
+            <div class="individuals-container">
+                <div class="person-card">
+                    <div class="person-photo-frame">
+                        <img src="m).jpg" alt="Жених Максим">
+                    </div>
+                    <h3>Жених</h3>
+                    <p class="person-name">Максим</p>
+                </div>
+                <div class="person-card">
+                    <div class="person-photo-frame">
+                        <img src="co3.jpg" alt="Невеста Софья">
+                    </div>
+                    <h3>Невеста</h3>
+                    <p class="person-name">Софья</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Пожелания по подаркам -->
+        <section class="gifts-section">
+            <h2><i class="fas fa-gift"></i> Пожелания по подаркам</h2>
+            <div class="gifts-text">
+                <p>Ваше присутствие в день нашей свадьбы - самый значимый подарок для нас!</p>
+                <p>Мы понимаем, что дарить цветы на свадьбу - это традиция, но мы не сможем насладиться их красотой в полной мере...</p>
+                <p>Будем рады любой другой альтернативе (вино или в денежном эквиваленте).</p>
+            </div>
+        </section>
+
+        <!-- Примечание -->
+        <section class="note-section">
+            <h2><i class="fas fa-sticky-note"></i> Примечание</h2>
+            <div class="note-text">
+                <p>Приглашение действует для взрослых гостей и детей от 12 лет.</p>
+                <p>Будем благодарны, если вы воздержитесь от криков "Горько" на празднике, ведь поцелуй — это знак выражения чувств, он не может быть по заказу.</p>
+            </div>
+        </section>
+
+        <!-- Подтверждение -->
+        <section class="confirmation-section">
+            <h2><i class="fas fa-check-circle"></i> Подтверждение</h2>
+            <p class="confirmation-deadline">Пожалуйста, подтвердите свое присутствие до <strong>01.06.2026</strong></p>
+            <p class="confirmation-text">Ждем Вас на нашей свадьбе!</p>
+            <p class="dress-code-notice">Будем благодарны, если вы придержитесь заданного дресс-кода, ведь этот день очень важен для нас!</p>
+
+            <!-- Изображение дресс-кода -->
+            <div class="dress-code-container">
+                <img src="dress-code.jpg" alt="Палитра дресс-кода" class="dress-code-palette">
+                <p class="dress-code-caption">Наша палитра для торжества</p>
+            </div>
+        </section>
+
+        <!-- ФОРМА ДЛЯ ПОДТВЕРЖДЕНИЯ НА ПОЧТУ -->
+        <section class="rsvp-form-section">
+            <h2><i class="fas fa-reply"></i> Подтвердите, пожалуйста, ваше присутствие</h2>
+            
+            <form id="rsvpForm" action="mailto:sonya.solomatina08@mail.ru" method="POST" enctype="text/plain">
+                <input type="hidden" name="_subject" value="Ответ на приглашение на свадьбу Максима и Софьи">
+                <input type="hidden" name="_format" value="plain">
+                
+                <div class="form-group">
+                    <label for="guestName">Ваше имя и фамилия *</label>
+                    <input type="text" id="guestName" name="Имя гостя" required placeholder="Например, Иван Иванов">
+                </div>
+                
+                <div class="form-group">
+                    <label>Вы сможете быть с нами в этот день? *</label>
+                    <div class="radio-group">
+                        <label class="radio-option">
+                            <input type="radio" name="Присутствие" value="Да, с радостью приду!" required>
+                            <span class="radio-custom"></span>
+                            <span class="radio-text">Да, с радостью приду!</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="Присутствие" value="К сожалению, не смогу" required>
+                            <span class="radio-custom"></span>
+                            <span class="radio-text">К сожалению, не смогу</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestsCount">Сколько человек приедет (включая вас)?</label>
+                    <select id="guestsCount" name="Количество гостей">
+                        <option value="1">1</option>
+                        <option value="2" selected>2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5+">5 и более</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Ваши пожелания или комментарии</label>
+                    <textarea id="message" name="Пожелания" rows="3" placeholder="Напишите нам несколько тёплых слов..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Отправить ответ на почту
+                </button>
+                
+                <p class="form-instruction">
+                    <i class="fas fa-info-circle"></i> После нажатия откроется ваша почта с готовым письмом. Просто нажмите «Отправить».
+                </p>
+            </form>
+            
+            <div id="formMessage" class="form-message" style="display:none;"></div>
+        </section>
+
+        <!-- Контакты и подвал -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-contacts">
+                    <h3><i class="fas fa-address-book"></i> По всем вопросам</h3>
+                    <p><i class="fas fa-phone"></i> Телефон: <a href="tel:+79209795686">8 920 979-56-86</a></p>
+                    <p class="signature">С любовью, <strong>Максим и Софья</strong></p>
+                </div>
+                <div class="footer-map">
+                    <!-- Универсальная ссылка на карту -->
+                    <div class="map-link-container">
+                        <h3><i class="fas fa-map-marker-alt"></i> Место проведения</h3>
+                        <p class="map-address">Ресторан "Гранд"<br>Касимов, ул. 50 лет СССР, 20А</p>
+                        <a href="https://yandex.ru/maps/org/grand/1143336289/?ll=41.396758%2C54.939259&z=16" 
+                           target="_blank" 
+                           class="map-link-btn">
+                            <i class="fas fa-directions"></i> Открыть маршрут в Яндекс.Картах
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer-copyright">© 2026 Приглашение на свадьбу Максима и Софьи. Создано с ❤️.</p>
+        </footer>
+    </div>
+
+    <!-- МУЗЫКАЛЬНЫЙ ПЛЕЕР -->
+    <div class="music-player">
+        <audio id="weddingMusic" loop>
+            <source src="Beautiful Boys - Нежная Любовь (hitmos.fm).mp3" type="audio/mpeg">
+            Ваш браузер не поддерживает аудио элемент.
+        </audio>
+        <button id="musicToggle" class="music-btn" title="Фоновая музыка">
+            <i class="fas fa-volume-mute" id="musicIcon"></i>
+            <span id="musicText">Включить музыку</span>
+        </button>
+    </div>
+
+    <!-- ВСЕ СКРИПТЫ В ОДНОМ МЕСТЕ -->
+    <script>
+        // ===== ТАЙМЕР ОБРАТНОГО ОТСЧЁТА =====
+        function updateCountdown() {
+            const weddingDate = new Date('2026-08-08T15:00:00').getTime();
+            const now = new Date().getTime();
+            const timeLeft = weddingDate - now;
+
+            if (timeLeft < 0) {
+                document.getElementById('countdown').innerHTML = 
+                    '<h3 style="color:#a87e56; margin: 20px 0; font-family:\'Parisienne\',cursive; font-size:2rem;">🎉 Свадьба состоялась! Спасибо, что были с нами!</h3>';
+                return;
+            }
+
+            const weeks = Math.floor(timeLeft / (1000 * 60 * 60 * 24 * 7));
+            const days = Math.floor((timeLeft % (1000 * 60 * 60 * 24 * 7)) / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+            document.getElementById('weeks').textContent = weeks.toString().padStart(2, '0');
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // ===== УПРАВЛЕНИЕ МУЗЫКОЙ =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('weddingMusic');
+            const toggleBtn = document.getElementById('musicToggle');
+            const musicIcon = document.getElementById('musicIcon');
+            const musicText = document.getElementById('musicText');
+            
+            audio.volume = 0.4;
+            
+            toggleBtn.addEventListener('click', function() {
+                if (audio.paused) {
+                    const playPromise = audio.play();
+                    
+                    if (playPromise !== undefined) {
+                        playPromise.then(() => {
+                            musicIcon.className = 'fas fa-volume-up';
+                            musicText.textContent = 'Выключить музыку';
+                            toggleBtn.classList.add('music-playing');
+                        }).catch(error => {
+                            console.log("Воспроизведение заблокировано:", error);
+                            alert('Нажмите кнопку еще раз для включения музыки.');
+                        });
+                    }
+                } else {
+                    audio.pause();
+                    musicIcon.className = 'fas fa-volume-mute';
+                    musicText.textContent = 'Включить музыку';
+                    toggleBtn.classList.remove('music-playing');
+                }
+            });
+            
+            audio.addEventListener('pause', function() {
+                if (!audio.ended) {
+                    musicIcon.className = 'fas fa-volume-mute';
+                    musicText.textContent = 'Включить музыку';
+                    toggleBtn.classList.remove('music-playing');
+                }
+            });
+        });
+
+        // ===== ОБРАБОТКА ФОРМЫ ДЛЯ EMAIL =====
+        document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+            const guestName = document.getElementById('guestName').value;
+            const messageElement = document.getElementById('formMessage');
+            
+            messageElement.style.display = 'block';
+            messageElement.innerHTML = `
+                <div style="text-align:center;">
+                    <i class="fas fa-envelope" style="font-size:2rem; color:#a87e56; margin-bottom:10px;"></i><br>
+                    <strong style="font-family:'Parisienne',cursive; font-size:1.5rem;">Спасибо, ${guestName}!</strong><br>
+                    <small>Сейчас откроется ваша почта. Просто нажмите «Отправить» в готовом письме.</small>
+                </div>
+            `;
+            messageElement.style.background = '#f9f5f0';
+            messageElement.style.color = '#a87e56';
+            messageElement.style.border = '2px solid #f0e6df';
+            messageElement.style.borderRadius = '12px';
+            messageElement.style.padding = '20px';
+            messageElement.style.marginTop = '25px';
+            
+            setTimeout(() => {
+                messageElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 300);
+        });
+    </script>
+</body>
+</html>
